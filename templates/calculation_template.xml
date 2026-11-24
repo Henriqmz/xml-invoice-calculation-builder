@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FinancialCalculation version="1.0">
+  <Header>
+    <ReferenceCode>{{REFERENCE_CODE}}</ReferenceCode>
+    <Department>{{DEPARTMENT}}</Department>
+    <Period>{{PERIOD}}</Period>
+    <Currency>BRL</Currency>
+  </Header>
+  <Parameters>
+    <BaseRate>{{BASE_RATE}}</BaseRate>
+    <ExtraHours>{{EXTRA_HOURS}}</ExtraHours>
+    <BonusPercent>{{BONUS_PERCENT}}</BonusPercent>
+  </Parameters>
+  <Totals>
+    <BaseAmount>{{BASE_AMOUNT}}</BaseAmount>
+    <ExtraAmount>{{EXTRA_AMOUNT}}</ExtraAmount>
+    <BonusAmount>{{BONUS_AMOUNT}}</BonusAmount>
+    <GrandTotal>{{GRAND_TOTAL}}</GrandTotal>
+  </Totals>
+</FinancialCalculation>
