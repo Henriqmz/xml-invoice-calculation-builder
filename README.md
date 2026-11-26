@@ -1,6 +1,8 @@
 # XML Financial Calculation Builder (Extrator + Motor de Cálculo + XML + Painel)
 
-Pipeline em Python + FastAPI para extrair parâmetros estruturados de documentos/planilhas de orçamento, executar cálculos financeiros padronizados (horas extras, adicionais, encargos e totais) e gerar arquivos **XML validados a partir de templates (`xml.etree.ElementTree`)** com painel web para conferência e download.
+![Interface XML Calculation Studio](docs/preview.png)
+
+Pipeline em Python + FastAPI para extrair parâmetros estruturados de documentos/planilhas de orçamento, executar cálculos financeiros padronizados (horas extras, adicionais, encargos e totais) e gerar arquivos **XML validados a partir de templates (`xml.etree.ElementTree`)** com painel web interativo para conferência, cópia e download.
 
 ## Arquitetura
 
